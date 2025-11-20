@@ -1,0 +1,72 @@
+html>
+ <head>
+ <title>Mondrian Composition</title>
+ <style>
+ body {
+     margin: 0;
+     padding: 0;
+     background-color: white;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh; /* Make sure the body takes up the full viewport height */
+ }
+ .grid-container {
+     width: 748px;
+     height: 748px;
+     position: relative;
+     border: 2px solid black; /* Add a border around the whole composition */
+ }
+ .rectangle {
+     position: absolute;
+     box-sizing: border-box; /* Include border in the element's total width and height */
+     border: 2px solid black;
+ }
+ /* Define colors */
+ .red { background-color: #E34234; }
+ .blue { background-color: #0072BB; }
+ .yellow { background-color: #FFDA63; }
+ .white { background-color: white; }
+ /* Define rectangle positions and sizes */
+ .red {
+     left: 0;
+     top: 0;
+     width: 50%;
+     height: 50%;
+ }
+ .white-1 {
+     left: 50%;
+     top: 50%;
+     width: 40%;
+     height: 20%;
+ }
+ .yellow {
+     left: 50%;
+     top: 50%;
+     width: 40%;
+     height: 5%;
+ }
+ .white-2 {
+     left: 50%;
+     top: 70%;
+     width: 40%;
+     height: 30%;
+ }
+ .blue {
+     left: 90%;
+     top: 70%;
+     width: 10%;
+     height: 30%;
+ }
+ </style>
+ </head>
+ <body>
+ <div class="grid-container">
+     <div class="rectangle red"></div>
+     <div class="rectangle white white-1"></div>
+     <div class="rectangle yellow"></div>
+     <div class="rectangle white white-2"></div>
+     <div class="rectangle blue"></div>
+ </div>
+ </body>
+ </html>
